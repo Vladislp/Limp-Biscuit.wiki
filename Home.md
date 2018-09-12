@@ -1,5 +1,5 @@
 ### Limp-Biscuit wiki!
-![](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjK6_KehLXdAhXH2SwKHdxnAPAQjRx6BAgBEAU&url=https%3A%2F%2Fwww.deviantart.com%2Fmarimarina%2Fart%2FLimp-Biscuit-189575474&psig=AOvVaw1k08eCQ3uIG0oLKubmGDNZ&ust=1536826802713830)
+
 
 # 1. etapp
 
