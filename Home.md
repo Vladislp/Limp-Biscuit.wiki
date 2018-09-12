@@ -4,7 +4,7 @@
 # 1. etapp
 
 * [Rakenduse koodirepositooriumi üles seadmine](https://github.com/Vladislp/Limp-Biscuit)
-* [Prototüüp](https://github.com/Vladislp/Limp-Biscuit/wiki/Prototuup)
+* [Prototüüp](https://github.com/Vladislp/Limp-Biscuit/wiki/Prototüüp)
 * [Projektiplaan](https://github.com/Vladislp/Limp-Biscuit/wiki/Projektiplaan)
 
 # 2. etapp
