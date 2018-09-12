@@ -8,7 +8,7 @@
 
 # 2. etapp
 
-Rakenduse ülesseadmine testkeskkonda 
+* Rakenduse ülesseadmine testkeskkonda 
 
 # 3.etapp Lihtsad võtted:
 
