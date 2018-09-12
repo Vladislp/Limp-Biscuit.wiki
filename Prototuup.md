@@ -1,1 +1,1 @@
-[homepage](https://github.com/Vladislp/Limp-Biscuit/blob/master/main2.png)
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/main2.png]]
