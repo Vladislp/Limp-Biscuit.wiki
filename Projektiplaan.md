@@ -9,5 +9,7 @@
 * Projektijuhiks valisime Aleks Kozajevi, kuna keegi peab ju teisi tööle sundima ning üldist töökäiku jälgima. Otsused võtame vastu kõik koos ning laseme kõigil oma arvamust avaldada. Üritame teha nii, et kõik saaksid sama palju aega panustada. 
 * Projekti arendamine toimub kõikidel oma kodus, aga kohtume ka ühe korra nädalas(Kolmapäeviti) Liivi õppehoones ning arutame projekti ning selle edasiarengu võimalusi.
 
-### Loodetavasti saame nii kõik õigeks ajaks tehtud.
+Loodetavasti saame nii kõik õigeks ajaks tehtud.
+
+
  
