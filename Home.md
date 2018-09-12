@@ -5,7 +5,7 @@
 
 * [Rakenduse koodirepositooriumi üles seadmine](https://github.com/Vladislp/Limp-Biscuit)
 * Prototüüp
-* Projektiplaan
+* [Projektiplaan](https://github.com/Vladislp/Limp-Biscuit/wiki/Projektiplaan)
 
 # 2. etapp
 
