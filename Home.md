@@ -9,7 +9,7 @@
 
 # 2. etapp
 
-* Rakenduse ülesseadmine testkeskkonda 
+* [Rakenduse ülesseadmine testkeskkonda](https://floating-springs-16192.herokuapp.com)
 
 # 3.etapp Lihtsad võtted:
 
