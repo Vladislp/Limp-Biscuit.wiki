@@ -9,7 +9,7 @@
 
 # 2. etapp
 
-* [Rakenduse ülesseadmine testkeskkonda](https://floating-springs-16192.herokuapp.com)
+* [Rakenduse ülesseadmine testkeskkonda](https://immense-scrubland-45043.herokuapp.com)
 
 # 3.etapp Lihtsad võtted:
 
