@@ -1,1 +1,0 @@
-[Koodirepositoorium](https://github.com/Vladislp/Limp-Biscuit)
