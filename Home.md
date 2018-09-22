@@ -7,6 +7,7 @@
 * [Prototüüp](https://github.com/Vladislp/Limp-Biscuit/wiki/Prototüüp)
 * [Projektiplaan](https://github.com/Vladislp/Limp-Biscuit/wiki/Projektiplaan)
 * [Rakenduse ülesseadmine testkeskkonda](https://immense-scrubland-45043.herokuapp.com)
+* SSL kasutamine
 
 # 2. etapp
 
