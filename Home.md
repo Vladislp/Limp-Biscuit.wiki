@@ -48,5 +48,5 @@
 * Automaattestid 
 * Jõudlustestid 
 
-#7.etapp
-*Funktsionaalsus
+# 7.etapp
+* Funktsionaalsus
