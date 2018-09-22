@@ -49,5 +49,5 @@
 * Automaattestid 
 * Jõudlustestid 
 
-# Funktsionaalsus:
-* Funktsionaalsusest realiseeritud järgmine 20% (punktid ei kahane ajas)
+#7.etapp
+*Funktsionaalsus
