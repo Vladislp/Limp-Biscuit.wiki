@@ -10,7 +10,7 @@
 
 # 2. etapp
 
-* [Rakenduse ülesseadmine testkeskkonda](https://immense-scrubland-45043.herokuapp.com)
+* [Rakenduse ülesseadmine testkeskkonda](https://routinestarter.herokuapp.com)
 
 # 3.etapp Lihtsad võtted:
 
