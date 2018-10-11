@@ -14,6 +14,8 @@
 
 # 3.etapp Lihtsad võtted:
 
+* [mitmekeelne kasutajaliides](https://github.com/Vladislp/Limp-Biscuit/commit/28bf504c4e0f617bbb74e01af30ee4626f62990a)
+* Veebilehel sisu esitamine kaardil
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
@@ -32,9 +34,7 @@
 * Pangalingi kasutamine
 * Autentimine (Facebook, Google Account, Live Id, OpenId, LDAP/Kerberos, ...)
 * AJAX kasutamine
-* Veebilehel sisu esitamine kaardil
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
-* mitmekeelne kasutajaliides
 * Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
 * Otsingumootoritele optimeerimine
 
