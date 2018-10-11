@@ -15,7 +15,7 @@
 # 3.etapp Lihtsad võtted:
 
 * [mitmekeelne kasutajaliides](https://github.com/Vladislp/Limp-Biscuit/commit/28bf504c4e0f617bbb74e01af30ee4626f62990a)
-* Veebilehel sisu esitamine kaardil
+* [Veebilehel sisu esitamine kaardil](https://github.com/Vladislp/Limp-Biscuit/commit/150f050fc793ee5ee69111c46ce376b7e83d4ea4)
 * Andmete salvestamine andmebaasi
 * Andmebaasi andmete esitamine (sh. JOIN lause)
 * Agregeeritud andmete esitamine
