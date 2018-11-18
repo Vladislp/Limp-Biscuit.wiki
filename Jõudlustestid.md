@@ -1,7 +1,7 @@
 Jõudlustestid simuleerisid 24 samaaegset kasutajat, kes teostasid iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni.
 Saadud andmed tabeli kujul:
-| Time | VUs active | Requests rate | Response time |
-| ---- | ---------- | ------------- | ------------- |
+| Time | VUs active | Requests rate | Response time | 
+| ---- | ---------- | ------------- | ------------- | 
 | 22:57:19  | 0 | | |
 | 22:57:12  | 1 | 2 r/s | 65ms |
 | 22:57:15  | 1 | - r/s | -ms |
