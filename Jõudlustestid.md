@@ -4,4 +4,3 @@ Saadud tulemused graafikul:
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Screenshot_25.png]]
 
 Analüüs:
-[[https://i.pinimg.com/originals/4d/2c/f8/4d2cf817057fd55e1ba7ccfea241e22e.png]]
