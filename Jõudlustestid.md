@@ -4,5 +4,12 @@ Esimesena mida võiks teha, on "StressTest". Kui veebirakendust hakkavad kasutam
 
 Siin on näidetud "StressTest" algseadistus.
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/vb.JPG]]
+
+Esimesed tulemused olid väga huvitavad.
+## "StressTest" tulemused
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/vb1.JPG]]
+## "StressTest" tulemuste kirjeldus
+
+
  
 
