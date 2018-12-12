@@ -1,6 +1,6 @@
 ###  Saadud tulemused graafikul:
-[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Screenshot_25.png]]
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/vb.JPG]]
 
 ###  Analüüs:
- Jõudlusteste simuleerisid 24 samaaegset kasutajat, kes teostasid iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni.
+ 
 
