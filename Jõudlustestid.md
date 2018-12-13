@@ -9,7 +9,7 @@ Esimesed tulemused olid väga huvitavad.
 ## "StressTest" tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/vb1.JPG]]
 ## "StressTest" tulemuste kirjeldus
-Keskmine ooteaeg on: . Suurim ooteaeg on: .
+Keskmine ooteaeg on: 108.1 ms . Suurim ooteaeg on: 128ms. See test oli tehtud juba pärast optimeerimist. Teoreetiliselt, kui tulevad kasutajad juurde, siis oote aeg peak olema rohkem (Ilma optimiseerimist). Siin võib näha, et kasutajad tulevad juurde, aga ootemis aeg ei lähe suurem, kui 128ms. Lehekülg töötab väga hästi.
 
 ### Test 2 ( Soak )
 Algseadistus
@@ -25,7 +25,9 @@ Algseadistus
 ## "Spike" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Spike1.JPG]]
 ## "Spike" test kirjeldus
-
-
+### Optimeerimine
+Optimeerimiseks, kasutasime sellist veebirakendust nagu "On-Demand load testing and perfomance testing | Load Impact"
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Opt.JPG]]
+See tulemust näitab veebirakenduse tööd arvutidel. Selleks, et saada sellist tulemust, võiks kustutada "paar" rida meie CSS failis. 
  
 
