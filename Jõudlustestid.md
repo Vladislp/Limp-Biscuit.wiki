@@ -9,7 +9,10 @@ Esimesed tulemused olid väga huvitavad.
 ## "StressTest" tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/vb1.JPG]]
 ## "StressTest" tulemuste kirjeldus
-Keskmine ooteaeg on: 108.1 ms . Suurim ooteaeg on: 128ms. See test oli tehtud juba pärast optimeerimist. Teoreetiliselt, kui tulevad kasutajad juurde, siis oote aeg peak olema rohkem (Ilma optimiseerimist). Siin võib näha, et kasutajad tulevad juurde, aga ootemis aeg ei lähe suurem, kui 128ms. Lehekülg töötab väga hästi.
+Leheküljel on 50 kasutajad. See test oli tehtud juba pärast optimeerimist. Teoreetiliselt, kui tulevad kasutajad juurde, siis oote aeg peak olema rohkem (Ilma optimiseerimist). Siin võib näha, et kasutajad tulevad juurde, aga ootemis aeg ei lähe suurem, kui 128ms. Lehekülg töötab väga hästi.
+
+Keskmine ooteaeg on: 108.1 ms .
+Suurim ooteaeg on: 128ms.
 
 ### Test 2 ( Soak )
 Algseadistus
@@ -17,7 +20,10 @@ Algseadistus
 ## "Soak" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Sokk1.JPG]]
 ## "Soak" test kirjeldus
-Laseme leheküljele 50 kasutajad. 
+Laseme leheküljele 50 kasutajad. Test tehtud pärast optimeerimist. See test näitas parimaid tulemusi, kui eelmine... keskmine ooteaeg on vähem, mis tähendab et rakendus töötas kiiremini. Huvitav olukord siin tekitas, et kui kasutajad hakkasid lahkuma leheküljest, siis millegi pärast ootamisaeg kiiresti suurenes. Pärast ka hakkas sama moodi langema.
+
+Keskmine ooteaeg on: 43.8ms  .
+Suurim ooteaeg on: 71ms  .
 
 ### Test 3 ( Spike )
 Algseadistus
@@ -25,6 +31,11 @@ Algseadistus
 ## "Spike" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Spike1.JPG]]
 ## "Spike" test kirjeldus
+Leheküljel on 50 kasutajad.
+
+Keskmine ooteaeg on:   .
+Suurim ooteaeg on:  .
+
 ### Optimeerimine
 Optimeerimiseks, kasutasime sellist veebirakendust nagu "On-Demand load testing and perfomance testing | Load Impact"
 See tulemust näitab veebirakenduse tööd arvutidel. Selleks, et saada sellist tulemust, võiks kustutada "paar" rida meie CSS failis. 
