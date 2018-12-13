@@ -33,11 +33,11 @@ Algseadistus
 ## "Spike" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Spike1.JPG]]
 ## "Spike" test kirjeldus
-Leheküljel on 50 kasutajad.
+Leheküljel on 50 kasutajad. Test oli tehtud pärast optimeerimist. "Spike" test simuleerib järsku kasutajate arvu suurenemist. Selle testi puhul, võib näha et kui kasutajaid ei ole veel nii palju, siis ooteaeg on juba suht stabiilne. Kui kasutajaid sai 50 kokku, siis juhtus ühel korral, et ootamis aeg sai 73ms. Pärast suure ootamisaeg, kõik sai jälle stabiilsem.
 
-Keskmine ooteaeg on:
+Keskmine ooteaeg on: 47 ms.
 
-Suurim ooteaeg on:
+Suurim ooteaeg on: 73ms.
 
 ### Optimeerimine
 Optimeerimiseks, kasutasime sellist veebirakendust nagu "On-Demand load testing and perfomance testing | Load Impact"
