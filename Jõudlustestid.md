@@ -29,5 +29,6 @@ Algseadistus
 Optimeerimiseks, kasutasime sellist veebirakendust nagu "On-Demand load testing and perfomance testing | Load Impact"
 See tulemust näitab veebirakenduse tööd arvutidel. Selleks, et saada sellist tulemust, võiks kustutada "paar" rida meie CSS failis. 
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Opt.JPG]]
- 
+See tulemust näitab veebirakenduse tööd telefoni peal.
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Opt1.JPG]]
 
