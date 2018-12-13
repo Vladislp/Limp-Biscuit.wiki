@@ -12,6 +12,7 @@ Esimesed tulemused olid väga huvitavad.
 Keskmine ooteaeg on: . Suurim ooteaeg on: .
 
 ### Test 2 ( Soak )
+Algseadistus
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Soakk.JPG]]
 ## "Soak" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Sokk1.JPG]]
@@ -19,9 +20,10 @@ Keskmine ooteaeg on: . Suurim ooteaeg on: .
 Laseme leheküljele 50 kasutajad. 
 
 ### Test 3 ( Spike )
-
+Algseadistus
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Spike.JPG]]
 ## "Spike" test tulemused
-
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Spike1.JPG]]
 ## "Spike" test kirjeldus
 
 
