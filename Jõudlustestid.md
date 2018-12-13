@@ -12,7 +12,7 @@ Esimesed tulemused olid väga huvitavad.
 Simulatsioon 20 samaaegset kasutajat, kes teostavad iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni. Keskmine ooteaeg on: . Suurim ooteaeg on: .
 
 ### Test 2 ( Soak )
-[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Sokk.JPG]]
+[[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Soakk.JPG]]
 ## "Soak" test tulemused
 [[https://github.com/Vladislp/Limp-Biscuit/blob/master/design_pildid/Sokk1.JPG]]
 ## "Soak" test kirjeldus
